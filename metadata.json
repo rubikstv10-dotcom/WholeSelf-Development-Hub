@@ -1,0 +1,6 @@
+{
+  "name": "Vellum",
+  "description": "A modern website login portal and Google Drive file workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
